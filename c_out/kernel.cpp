@@ -1,0 +1,5 @@
+extern "C" __attribute__((global)) void __attribute__((amdgpu_flat_work_group_size(1, 1))) E(int* data0_1, int* data1_1, int* data2_1) {
+  int val0 = (*(data1_1+0));
+  int val1 = (*(data2_1+0));
+  *(data0_1+0) = (val0+val1);
+}
